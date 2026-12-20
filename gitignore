@@ -1,0 +1,8 @@
+data/
+*.csv
+*.npz
+bert_model/
+bert_model.zip
+.venv/
+__pycache__/
+.idea/
